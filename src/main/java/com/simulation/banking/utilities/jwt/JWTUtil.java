@@ -14,4 +14,12 @@ public class JWTUtil {
     
     @Value("${spring.jwt.issuer}")
     private String issuer;
+
+    public String createToken(String username){
+        try {
+        } catch (Exception e) {
+            // TODO: handle exception
+        }
+        return "";
+    }
 }
