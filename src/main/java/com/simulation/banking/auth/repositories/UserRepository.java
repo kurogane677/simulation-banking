@@ -5,7 +5,7 @@ import java.util.Optional;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
-import com.simulation.banking.auth.entities.Users;
+import com.simulation.banking.auth.models.entities.Users;
 
 @Repository
 public interface UserRepository extends JpaRepository<Users, String> {

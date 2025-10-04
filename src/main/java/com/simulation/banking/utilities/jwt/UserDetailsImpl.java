@@ -8,7 +8,7 @@ import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
-import com.simulation.banking.auth.entities.Users;
+import com.simulation.banking.auth.models.entities.Users;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

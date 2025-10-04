@@ -1,0 +1,10 @@
+CREATE TABLE bank_accounts(
+	id CHAR(36) NOT NULL,
+	user_id CHAR(36) NOT NULL,
+	account_number VARCHAR(20) UNIQUE,
+	account_name VARCHAR(255),
+	balance DECIMAL(15, 2),
+	created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+	PRIMARY KEY (id),
+	FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+)ENGINE=INNODB;
